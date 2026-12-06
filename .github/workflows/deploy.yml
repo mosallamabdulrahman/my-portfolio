@@ -40,7 +40,7 @@ jobs:
           local-dir: ./dist/
           server-dir: ./
 
-  # GitHub Pages project site -> served from "/My-Portfolio/"
+  # GitHub Pages project site -> served from "/<repo-name>/"
   pages:
     name: GitHub Pages
     runs-on: ubuntu-latest
@@ -56,10 +56,10 @@ jobs:
 
       - run: npm ci
 
-      - name: Build (base "/My-Portfolio/")
+      - name: Build (base "/<repo-name>/")
         run: npm run build
         env:
-          BASE_PATH: /My-Portfolio/
+          BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: Publish to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
