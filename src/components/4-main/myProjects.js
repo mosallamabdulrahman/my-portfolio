@@ -127,11 +127,4 @@ export const myProjects = [
     linkGithub:
       "https://github.com/mosallamabdulrahman/JavaScript-Game-Rock-Paper-Scissors",
   },
-  {
-    projectTitle: "Todos by React + Vite",
-    category: ["react"],
-    imgPath: "./images/todos-by-react.jpg",
-    liveLink: "https://mosallamabdulrahman.github.io/Todos-by-React/",
-    linkGithub: "https://github.com/mosallamabdulrahman/Todos-by-React",
-  },
 ];

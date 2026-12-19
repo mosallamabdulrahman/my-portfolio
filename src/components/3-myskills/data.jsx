@@ -7,8 +7,10 @@ import {
   SiJavascript,
   SiTypescript,
   SiReact,
+  SiNextdotjs,
   SiPhp,
   SiGithub,
+  SiWordpress,
 } from "react-icons/si";
 
 const skills = [
@@ -24,7 +26,6 @@ const skills = [
     // @ts-ignore
     icon: <SiCss3 color="#2563EB" size={40} />,
   },
-  
   {
     title: "Tailwind CSS",
     level: "Advanced",
@@ -56,16 +57,28 @@ const skills = [
     icon: <SiReact color="#61DAFB" size={40} />,
   },
   {
-    title: "PHP",
+    title: "Next.js",
     level: "Intermediate",
     // @ts-ignore
-    icon: <SiPhp color="#777BB4" size={40} />,
+    icon: <SiNextdotjs color="#000000" size={40} />,
   },
   {
     title: "GitHub",
     level: "Intermediate",
     // @ts-ignore
     icon: <SiGithub color="#181717" size={40} />,
+  },
+  {
+    title: "WordPress",
+    level: "Intermediate",
+    // @ts-ignore
+    icon: <SiWordpress color="#21759B" size={40} />,
+  },
+  {
+    title: "PHP",
+    level: "Intermediate",
+    // @ts-ignore
+    icon: <SiPhp color="#777BB4" size={40} />,
   },
 ];
 

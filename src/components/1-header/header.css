@@ -11,7 +11,6 @@
 =========================== */
 header.flex {
   justify-content: space-between;
-  padding: 0 2.4rem;
   margin-top: 1.2rem;
 }
 
@@ -118,8 +117,7 @@ header .fixed {
 header .fixed ul.modal {
   animation: mymove 0.77s 1;
   width: 75%;
-margin-inline: auto;
-
+  margin-inline: auto;
 
   margin-top: 2rem;
   border-radius: 1rem;

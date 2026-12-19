@@ -20,7 +20,7 @@ const Footer = () => {
 
       <p>
         Designed by{" "}
-        <a className="a-Footer" href="https://github.com/mosallamabdulrahman">
+        <a className="a-Footer" href="https://wa.me/201021688499">
           Abdelrahman Rafat
         </a>
       </p>

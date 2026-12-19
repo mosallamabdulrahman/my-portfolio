@@ -21,7 +21,7 @@ main section.left-section.flex {
 main section.left-section.flex button {
   background-color: rgba(36, 37, 46, 1);
   width: 11rem;
-  padding: 0.75rem 0;
+  padding: 0.75rem 2px;
   text-align: center;
   font-size: 1.05rem;
   text-transform: capitalize;
@@ -175,7 +175,7 @@ p.sub-title a:hover {
 
   main section.left-section.flex button {
     width: 7rem;
-    padding: 0.8rem 0;
+    padding: 0.8rem 2px;
     font-size: 0.9rem;
   }
 }
